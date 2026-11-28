@@ -34,7 +34,7 @@
       <td align="center" vertical-align="middle">
         <a href="https://monkeytype.com/profile/finityfly" target="blank">
           <br />
-          <img align="center" src="https://monkeytype-readme.com/generate-svg/finityfly/rainbow_trail" alt="finityfly-monkeytype" />
+          <img align="center" src="https://monkeytypecard.vercel.app/monkeytype.svg?username=finityfly&theme=paper&wordValue=10&timeValue=15" alt="finityfly-monkeytype" />
         </a>
       </td>
     </tr>
